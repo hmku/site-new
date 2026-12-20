@@ -46,15 +46,6 @@ layout: default
           <span class="project-description">A fantasy basketball manager run by AI agents on top of a Python quant engine: projections, a draft optimizer, daily lineup optimization, and Monte Carlo matchup odds for each of the nine categories.</span>
         </span>
       </a>
-      <a class="project-card" href="https://wayfarer.harrisonku.com/" target="_blank" rel="noopener noreferrer">
-        <span class="project-image">
-          <img src="{{ '/assets/images/wayfarer.png' | relative_url }}" alt="Wayfarer's Been list with sample data: ten destinations such as Kyoto, Lisbon and Banff, each with a score from both partners and a combined Together score">
-        </span>
-        <span class="project-copy">
-          <span class="project-heading"><strong>wayfarer</strong><span aria-hidden="true">↗</span></span>
-          <span class="project-description">A private travel journal for two: places we've been and want to go, ranked by head-to-head comparisons into a shared score, with visit dates and notes. Installs on a phone's home screen.</span>
-        </span>
-      </a>
       <a class="project-card" href="https://github.com/hmku/jamcorder" target="_blank" rel="noopener noreferrer">
         <span class="project-image">
           <img src="{{ '/assets/images/jamcorder.png' | relative_url }}" alt="Jamcorder's recordings page with sample data: practice time and streak, a 14-day chart, and piano rolls of two recordings">
