@@ -55,6 +55,24 @@ layout: default
           <span class="project-description">A private travel journal for two: places we've been and want to go, ranked by head-to-head comparisons into a shared score, with visit dates and notes. Installs on a phone's home screen.</span>
         </span>
       </a>
+      <a class="project-card" href="https://github.com/hmku/jamcorder" target="_blank" rel="noopener noreferrer">
+        <span class="project-image">
+          <img src="{{ '/assets/images/jamcorder.png' | relative_url }}" alt="Jamcorder's recordings page with sample data: practice time and streak, a 14-day chart, and piano rolls of two recordings">
+        </span>
+        <span class="project-copy">
+          <span class="project-heading"><strong>jamcorder</strong><span aria-hidden="true">↗</span></span>
+          <span class="project-description">A Mac app that records everything I play on a MIDI keyboard, with nothing to press. It hosts piano plug-ins without a DAW, tracks practice time, and shares clips as links that play in the browser.</span>
+        </span>
+      </a>
+      <a class="project-card" href="https://pinyin-lyrics.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <span class="project-image">
+          <img src="{{ '/assets/images/pinyin-lyrics.png' | relative_url }}" alt="Pinyin Lyrics showing the folk song Jasmine Flower with pinyin above each character, next to a searchable song list">
+        </span>
+        <span class="project-copy">
+          <span class="project-heading"><strong>pinyin lyrics</strong><span aria-hidden="true">↗</span></span>
+          <span class="project-description">A web app for reading Chinese pop lyrics with pinyin above every character, plus guitar chords, duet singer colors, and a quiz mode. Works offline once installed.</span>
+        </span>
+      </a>
     </div>
   </div>
 </section>
